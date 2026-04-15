@@ -1,0 +1,6 @@
+.env
+venv/
+__pycache__/
+database.db
+*.pyc
+11.12.1
